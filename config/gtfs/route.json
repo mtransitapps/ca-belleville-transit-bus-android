@@ -45,6 +45,10 @@
             "id_part": 21905000
         },
         {
+            "char": "BSW",
+            "id_part": 21924000
+        },
+        {
             "char": "BTT",
             "id_part": 22020000
         },
@@ -69,6 +73,22 @@
             "id_part": 32018000
         },
         {
+            "char": "CSE",
+            "id_part": 31905000
+        },
+        {
+            "char": "CSW",
+            "id_part": 31924000
+        },
+        {
+            "char": "DSE",
+            "id_part": 41905000
+        },
+        {
+            "char": "DSW",
+            "id_part": 41924000
+        },
+        {
             "char": "DUN",
             "id_part": 42114000
         },
@@ -91,6 +111,10 @@
         {
             "char": "HKY",
             "id_part": 81125000
+        },
+        {
+            "char": "HPD",
+            "id_part": 81604000
         },
         {
             "char": "HRD",
@@ -127,6 +151,10 @@
         {
             "char": "MOI",
             "id_part": 131509000
+        },
+        {
+            "char": "MSW",
+            "id_part": 131924000
         },
         {
             "char": "NFR",
